@@ -116,3 +116,11 @@ If deploying to a GitHub Pages *project* page (not a custom domain), you may nee
 React 18 · Vite 5 · Tailwind CSS 3 · Framer Motion · React Router 6 · Lucide Icons · EmailJS
 
 Built for Guru Color Lab, Vadakuthu — established 2020.
+
+---
+
+## 7. License
+
+Original website source code is licensed under the MIT License — see [LICENSE](./LICENSE).
+
+Client-owned branding/assets for Guru Color Lab, external Unsplash placeholder images, and third-party dependencies remain subject to their respective rights and licences; see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
